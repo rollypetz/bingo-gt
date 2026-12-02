@@ -1,0 +1,6 @@
+{
+  "name": "Grand Parlour Bingo",
+  "description": "Classic 75-ball bingo game with tactile dauber cards, automated or manual ball calling, and customizable winning patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
